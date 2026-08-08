@@ -8,6 +8,10 @@ The application compares the ResNet50 and EfficientNet-B0 CNN architectures, sel
 
 > ⚠️ Medical disclaimer: The application is for educational and research purposes only and is not a medical diagnostic tool.
 ---
+
+### 📊 Dataset
+You can download the skin disease image dataset used in this project from [Kaggle](https://www.kaggle.com/code/hermitsays/skin-disease-classification-with-resnet50/input).
+
 ## ✨ Features
 
 🧠 Deep learning-assisted skin disease classification
