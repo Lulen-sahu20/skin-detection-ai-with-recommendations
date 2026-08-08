@@ -2,6 +2,11 @@
 
 ## AI Assisted Skin Disease Classifier with ResNet50, EfficientNet-B0, Grad-CAM and Gemini AI
 
+🚨 **Important:**
+### 🤖 Machine Learning Model
+Due to GitHub file size limits, download the trained model file from [https://drive.google.com/file/d/1T3tNfMktCCK4uhhjM-GT8pra0Uf2wK3L/view?usp=sharing]. Place it in the main project folder before running the code.
+
+
 End-to-end deep learning skin disease imaging application which uses Computer Vision, Transfer Learning, Explainable AI, Generative AI to classify skin disease images and provide visual explanations and educational information.
 
 The application compares the ResNet50 and EfficientNet-B0 CNN architectures, selects the best performing model, applies Grad-CAM to visualize predictions, displays prediction probabilities and uses Gemini AI for educational information and general recommendation.
